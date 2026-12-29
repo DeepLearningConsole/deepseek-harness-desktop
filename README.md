@@ -6,7 +6,7 @@
 
 
 
-[项目官网](https://wd-china.github.io/deepseek-harness-desktop/) · [下载版本](https://github.com/WD-CHINA/deepseek-harness-desktop/releases)
+[项目官网](https://deeplearningconsole.github.io/deepseek-harness-desktop/) · [下载版本](https://github.com/DeepLearningConsole/deepseek-harness-desktop/releases)
 
 ![DeepSeek Harness Desktop social preview](site/og.png)
 
@@ -55,7 +55,7 @@ Electron Main
 - macOS 或 Windows；Linux 仅保留 electron-builder 配置，不在当前 CI 支持矩阵内
 
 ```bash
-git clone git@github.com:WD-CHINA/deepseek-harness-desktop.git
+git clone git@github.com:DeepLearningConsole/deepseek-harness-desktop.git
 cd deepseek-harness-desktop
 npm ci
 npm start
