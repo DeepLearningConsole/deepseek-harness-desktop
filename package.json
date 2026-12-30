@@ -7,11 +7,11 @@
   "author": "Bill",
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/WD-CHINA/deepseek-harness-desktop.git"
+    "url": "git+ssh://git@github.com/DeepLearningConsole/deepseek-harness-desktop.git"
   },
-  "homepage": "https://wd-china.github.io/deepseek-harness-desktop/",
+  "homepage": "https://deeplearningconsole.github.io/deepseek-harness-desktop/",
   "bugs": {
-    "url": "https://github.com/WD-CHINA/deepseek-harness-desktop/issues"
+    "url": "https://github.com/DeepLearningConsole/deepseek-harness-desktop/issues"
   },
   "type": "module",
   "main": "dist/main.js",
